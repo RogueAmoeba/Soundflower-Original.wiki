@@ -1,1 +1,7 @@
-Welcome to the Soundflower wiki!
+User info is @ the GoogleCode wiki.
+
+h2. Version Numbers
+
+* xcconfig file for the kext
+* Info.plist for SoundflowerBed
+* The NIB for the SoundflowerBed get info window.
