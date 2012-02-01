@@ -3,8 +3,8 @@ h2. Introduction
 Soundflower was originally developed and financed by Matt Ingalls for Cycling '74.  Good information still exists at "Cycling 74's Soundflower Page":http://cycling74.com/products/soundflower/
 
 Additional contributions or resources have come by the way of:
-  * [http://rogueamoeba.com/ Rogue Amoeba]
-  * [http://thirdcog.eu/apps/soundflower Third Cog]
+  * "Rogue Amoeba":http://rogueamoeba.com/
+  * "Third Cog":http://thirdcog.eu/apps/soundflower
   * Morton Heller
   * Others!
 
