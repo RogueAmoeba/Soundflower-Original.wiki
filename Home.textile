@@ -1,7 +1,7 @@
-User info is @ the GoogleCode wiki.
+h2. Soundflower Users
 
-h2. Version Numbers
+* "Change Log":https://github.com/tap/Soundflower/wiki/Change-Log
 
-* xcconfig file for the kext
-* Info.plist for SoundflowerBed
-* The NIB for the SoundflowerBed get info window.
+h2. Soundflower Developers
+
+* "Developer Helper":https://github.com/tap/Soundflower/wiki/Developer-Helper
