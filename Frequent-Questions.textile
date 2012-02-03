@@ -1,0 +1,8 @@
+h3. How do I get Audacity to record a webstream using Soundflower?
+
+bq. I simply select Soundflower as the input device for Audacity (using 2-channel or 16-channel makes no difference). Hitting record button on audacity fails to make it record the webstream.  Audacity works fine otherwise, i.e. with mic, etc.
+
+Open Apple's *Audio MIDI Setup.app* (in the /Applications/Utilities folder). Make sure that you have the input/output set in (unless set through another 3rd 
+party program) to go through Soundflower.  It cannot relay anything unless it is receiving something.
+
+Additionally, check the output levels of Soundflower in *Audio MIDI Setup* to make sure that they are not attenuating the signal.
