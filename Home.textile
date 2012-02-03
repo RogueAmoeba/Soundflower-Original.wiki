@@ -12,6 +12,10 @@ h2. Soundflower Users
 
 * "Change Log":https://github.com/tap/Soundflower/wiki/Change-Log
 
+Soundflowers in the Wild:
+
+* "How to Use Soundflower (on WikiHow)":http://www.wikihow.com/Record-Application-Audio-With-Soundflower
+
 h2. Soundflower Developers
 
 * "Developer Helper":https://github.com/tap/Soundflower/wiki/Developer-Helper
