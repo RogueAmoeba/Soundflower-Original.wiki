@@ -1,6 +1,10 @@
 A more detailed list of changes can be found @ http://github.com/tap/Soundflower/commits/master
 
-h2. Version 1.6 (Release Candidate #1)
+h2. Version 1.6.1
+
+  * More permissions fixes for admin users who are not 501
+
+h2. Version 1.6
 
   * SoundflowerBed: new 'clone to all channels' feature submitted by iSchemy.
   * Volume controls are now logarithmic
