@@ -1,6 +1,6 @@
 A more detailed list of changes can be found @ http://github.com/tap/Soundflower/commits/master
 
-h2. Version 1.6.1
+h2. Version 1.6.1 & 1.6.2
 
   * More permissions fixes for admin users who are not 501
 
