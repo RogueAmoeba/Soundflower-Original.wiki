@@ -11,6 +11,7 @@ Additional contributions or resources have come by the way of:
 h2. Soundflower Users
 
 * "Change Log":https://github.com/tap/Soundflower/wiki/Change-Log
+* *"Frequent Questions":https://github.com/tap/Soundflower/wiki/Frequent-Questions*
 
 Soundflowers in the Wild:
 
