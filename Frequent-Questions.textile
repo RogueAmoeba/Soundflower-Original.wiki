@@ -11,7 +11,7 @@ ____
 
 h3. When I click on the flower icon in the menubar (SoundflowerBed) it tells me "Soundflower is not installed!" -- What now?
 
-If you just installed Soundflower, the OS may not have been able to start the Soundflower extension for some reason.  Typically rebooting the computer will fix this problem.
+If you just installed Soundflower, the OS may not have been able to start the Soundflower extension for some reason.  Typically *rebooting the computer* will fix this problem.
 
 If you had a previous version of Soundflower installed, it is recommended that you fully uninstall Soundflower using the uninstall script in the latest version prior to re-installing the new version.
 
