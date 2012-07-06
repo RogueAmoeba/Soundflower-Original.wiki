@@ -10,8 +10,8 @@ Additional contributions or resources have come by the way of:
 
 h2. Soundflower Users
 
-* "Change Log":https://github.com/tap/Soundflower/wiki/Change-Log
-* *"Frequent Questions":https://github.com/tap/Soundflower/wiki/Frequent-Questions*
+* "Change Log":https://github.com/Cycling74/Soundflower/wiki/Change-Log
+* *"Frequent Questions":https://github.com/Cycling74/Soundflower/wiki/Frequent-Questions*
 
 Soundflowers in the Wild:
 
@@ -19,4 +19,4 @@ Soundflowers in the Wild:
 
 h2. Soundflower Developers
 
-* "Developer Helper":https://github.com/tap/Soundflower/wiki/Developer-Helper
+* "Developer Helper":https://github.com/Cycling74/Soundflower/wiki/Developer-Helper
