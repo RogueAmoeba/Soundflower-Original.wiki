@@ -1,4 +1,4 @@
-A more detailed list of changes can be found @ http://github.com/Cycling74/Soundflower/commits/master
+A more detailed list of changes can be found @ "http://github.com/Cycling74/Soundflower/commits/master":http://github.com/Cycling74/Soundflower/commits/master
 
 h2. Version 1.6.1 & 1.6.2
 
