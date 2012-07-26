@@ -1,5 +1,14 @@
 A more detailed list of changes can be found @ "http://github.com/Cycling74/Soundflower/commits/master":http://github.com/Cycling74/Soundflower/commits/master
 
+h2. Version 1.6.4
+
+  * SoundflowerBed now supports the 64-channel version of the Soundflower extension
+
+h2. Version 1.6.3
+
+  * Installer is code-signed for compatibility with Gate Keeper on OS 10.8.x
+  * Multichannel Driver now supports 64 channels (was previously 16 channels)
+
 h2. Version 1.6.1 & 1.6.2
 
   * More permissions fixes for admin users who are not 501
