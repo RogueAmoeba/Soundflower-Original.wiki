@@ -1,5 +1,9 @@
 A more detailed list of changes can be found @ "http://github.com/Cycling74/Soundflower/commits/master":http://github.com/Cycling74/Soundflower/commits/master
 
+h2. Version 1.6.5
+
+  * Fix problems with installer certificate
+
 h2. Version 1.6.4
 
   * SoundflowerBed now supports the 64-channel version of the Soundflower extension
