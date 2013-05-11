@@ -1,6 +1,6 @@
 h2. Introduction
 
-Soundflower was originally developed and financed by Matt Ingalls for Cycling '74.  Good information still exists at "Cycling 74's Soundflower Page":http://cycling74.com/products/soundflower/
+Soundflower was originally developed and financed by Matt Ingalls for Cycling '74.  Good information still exists at "Cycling 74's Soundflower Page":"http://cycling74.com/products/soundflower/":http://cycling74.com/products/soundflower/
 
 Additional contributions or resources have come by the way of:
   * "Rogue Amoeba":http://rogueamoeba.com/
